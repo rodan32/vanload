@@ -27,8 +27,12 @@ export const transit350Wagon2016: VehicleLayout = {
   id: 'ford-transit-350-2016-12pax',
   name: 'Ford Transit 350 Wagon (12 Pax)',
   make: 'Ford',
-  model: 'Transit 350 Wagon',
+  model: 'Transit 350',
   year: 2016,
+  trim: 'XLT',
+  roofHeight: 'low',
+  wheelbase: 'regular', // 148" WB
+  bodyStyle: 'wagon',
   capacity: 12,
   dimensions: {
     width: 81.3, // inches (excluding mirrors)

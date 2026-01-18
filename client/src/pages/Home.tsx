@@ -186,7 +186,15 @@ export default function Home() {
           <Card className="swiss-card h-full flex flex-col shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
             <CardHeader className="pb-4 border-b-2 border-black mb-8">
               <CardTitle className="uppercase tracking-widest text-lg">Vehicle Visualization</CardTitle>
-              <CardDescription>Top-down view • Ford Transit 350 Wagon</CardDescription>
+              <CardDescription>
+                Top-down view • {transit350Wagon2016.year} {transit350Wagon2016.make} {transit350Wagon2016.model}
+                <span className="ml-2 px-1.5 py-0.5 bg-black text-white text-[10px] font-bold uppercase">
+                  {transit350Wagon2016.roofHeight} Roof
+                </span>
+                <span className="ml-2 px-1.5 py-0.5 bg-black text-white text-[10px] font-bold uppercase">
+                  {transit350Wagon2016.bodyStyle}
+                </span>
+              </CardDescription>
             </CardHeader>
             <CardContent className="flex-1 flex items-center justify-center bg-white p-0">
               <VehicleVisualizer 

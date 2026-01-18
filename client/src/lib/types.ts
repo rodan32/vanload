@@ -33,6 +33,12 @@ export interface VehicleLayout {
   make: string;
   model: string;
   year: number;
+  // Sub-model specifics
+  trim?: string; // e.g., "XLT", "XL"
+  roofHeight?: 'low' | 'medium' | 'high';
+  wheelbase?: 'regular' | 'long' | 'extended';
+  bodyStyle?: 'wagon' | 'cargo' | 'cutaway';
+  
   capacity: number;
   seats: Seat[];
   doors: Door[];
